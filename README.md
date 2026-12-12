@@ -51,6 +51,15 @@ Evaluated across 591 test users and 20,706 held-out ratings with zero data leaka
 
 | Strategy | NDCG@10 | 95% Bootstrap CI | Recall@10 | Hit Rate | Novelty | Diversity |
 |---|---|---|---|---|---|---|
+| Random Baseline | 0.0015 | [0.0005, 0.0026] | 0.0007 | 0.0135 | 15.61 | 0.8354 |
+| Popularity Baseline | 0.0596 | [0.0496, 0.0692] | 0.0347 | 0.2876 | 9.17 | 0.7504 |
+| Sanity (Popularity Blend) | 0.0596 | [0.0496, 0.0692] | 0.0347 | 0.2876 | 9.17 | 0.7504 |
+| Popular in Taste | 0.0511 | [0.0433, 0.0596] | 0.0313 | 0.2707 | 10.03 | 0.5570 |
+| Content-Only | 0.0291 | [0.0234, 0.0344] | 0.0208 | 0.2014 | 11.13 | 0.5420 |
+| Item-kNN CF | 0.0420 | [0.0337, 0.0503] | 0.0231 | 0.2014 | 10.43 | 0.7614 |
+| Explicit ALS | 0.0456 | [0.0377, 0.0541] | 0.0272 | 0.2420 | 10.18 | 0.7616 |
+| Implicit Co-occurrence | 0.0921 | [0.0808, 0.1021] | 0.0636 | 0.4061 | 9.22 | 0.7985 |
+| **CineMatch Hybrid** | **0.0982** | **[0.0873, 0.1099]** | **0.0703** | **0.4349** | **9.21** | **0.7670** |
 
 
 **Active Serving Strategy**: `CineMatch Hybrid`
