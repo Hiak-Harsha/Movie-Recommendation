@@ -19,3 +19,4 @@ if (fs.existsSync(webPublic) && !fs.existsSync(rootPublic)) {
   fs.cpSync(webPublic, rootPublic, { recursive: true });
   console.log("[SYNC] Copied apps/web/public -> public at project root");
 }
+

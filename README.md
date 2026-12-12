@@ -104,3 +104,9 @@ Access the application at `http://localhost:3000`.
 
 - **MovieLens**: F. Maxwell Harper and Joseph A. Konstan. 2015. The MovieLens Datasets: History and Context. ACM TiiS 5, 4, Article 19. Non-commercial, educational use only.
 - **TMDB**: Movie metadata and posters provided by The Movie Database (TMDB). This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+---
+
+## 6. License
+
+Code in this repository is licensed under the **MIT License** — see [LICENSE](LICENSE) for details. (The MovieLens dataset remains subject to GroupLens's non-commercial, educational research license.)
